@@ -1,1 +1,1 @@
-&copy; 2020 Llama (llamaiscoollmao). Account Saver is an open-source software with no limits of use.
+&copy; 2021 llamaiscoollmao. Account Saver is an open-source software with no limits of use.
